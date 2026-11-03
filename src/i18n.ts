@@ -619,6 +619,10 @@ export const ui: Record<Locale, Content> = {
           "answer": "25 اکتوبر 2026 کو منتظم کے مرکزی صفحے پر صبح 8 بجے سے غروب سے آدھا گھنٹہ پہلے تک، جبکہ نقشے پر روزانہ صبح 9 سے شام 5 بجے درج تھے۔ دونوں میں فرق ہے؛ سفر سے پہلے منتظم سے تصدیق کریں۔"
         },
         {
+          "question": "کیا قلعہ لاہور رات کو بھی کھلا رہتا ہے؟",
+          "answer": "اکتوبر 2026 میں پاکستانی میڈیا نے والڈ سٹی آف لاہور اتھارٹی کے حوالے سے اطلاع دی کہ قلعہ لاہور اور شالامار باغات رات 7 بجے سے 11 بجے تک سیاحوں کے لیے کھلے رکھے جائیں گے (رپورٹس کے مطابق رات کا ٹکٹ عام زائر 1000، تین سے دس سال کے بچوں 500 اور غیر ملکی سیاح 2000 روپے)۔ یہ اعلان میڈیا رپورٹس پر مبنی ہے اور دن کے اوقات سے الگ ہے؛ جانے سے پہلے منتظم سے موجودہ ٹکٹ اور اوقات کی تصدیق کریں۔"
+        },
+        {
           "question": "شیش محل (Sheesh Mahal) قلعے میں کیا ہے؟",
           "answer": "شیش محل شاہ جہاں کے عہد کا نجی شاہی حصہ ہے جس میں آئینہ کاری، سنگِ مرمر اور باریک تزئین ہے۔ یہ قلعہ لاہور کی سب سے مشہور یادگاروں میں سے ایک ہے اور مغل فنِ تعمیر کا شاہکار سمجھا جاتا ہے۔"
         },
@@ -1205,6 +1209,10 @@ export const ui: Record<Locale, Content> = {
         {
           "question": "What are the Lahore Fort opening hours?",
           "answer": "Checked 25 October 2026: the operator homepage lists 8:00 AM until half an hour before sunset; Maps lists 9:00 AM–5:00 PM daily. These differ. Confirm with the operator before travelling."
+        },
+        {
+          "question": "Does Lahore Fort open at night?",
+          "answer": "In October 2026 Pakistani media reported, citing the Walled City of Lahore Authority, that Lahore Fort and Shalimar Gardens would stay open from 7:00 pm to 11:00 pm (reports: night ticket Rs.1000 general, Rs.500 for children aged three to ten, Rs.2000 for foreign visitors). This is media reporting and is separate from the daytime schedule; confirm current tickets and timings with the operator before travelling."
         },
         {
           "question": "What is the Sheesh Mahal (Mirror Palace) inside the fort?",

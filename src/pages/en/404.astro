@@ -5,7 +5,7 @@ const locale = 'en' as const;
 const title = withSiteName(locale, 'Page not found');
 ---
 
-<BaseLayout title={title} description="The requested page is not available." locale={locale} noindex={true}>
+<BaseLayout title={title} description="The requested page is not available." locale={locale} noindex={true} alternates={{ ur: '/404.html' }}>
   <section class="notfound">
     <div class="wrap notfound-wrap">
       <h1>404</h1>
