@@ -530,7 +530,7 @@ export const ui: Record<Locale, Content> = {
     "responsibility": {
       "eyebrow": "شعور اور ذمہ داری",
       "h2": "سیاحتی ذمہ داری اور تحفظ",
-      "p": "یہ رہنما ایک آزاد، غیر منافع بخش معلوماتی منصوبہ ہے۔ قلعے کو محفوظ رکھنے میں آپ کا کردار اس کی دیکھ بھال کا حصہ ہے — ذیل کے نکات سفر کے دوران مددگار ثابت ہوں گے۔",
+      "p": "یہ رہنما ایک آزاد معلوماتی منصوبہ ہے۔ قلعے کو محفوظ رکھنے میں آپ کا کردار اس کی دیکھ بھال کا حصہ ہے — ذیل کے نکات سفر کے دوران مددگار ثابت ہوں گے۔",
       "cards": [
         {
           "title": "ورثے کا تحفظ",
@@ -642,7 +642,7 @@ export const ui: Record<Locale, Content> = {
       "fine": "ماخذ 25 اکتوبر 2026 کو دیکھے گئے۔ نقشے کی درجہ بندی اور تعداد تیسرے فریق کا اسی تاریخ کا اندراج ہیں، اس سائٹ کے جمع کردہ تبصرے نہیں۔ ہر تفصیلی رہنما کے اصل ماخذ الگ درج ہیں۔"
     },
     "footer": {
-      "desc": "یہ ویب سائٹ ایک آزاد، غیر منافع بخش سیاحتی معلوماتی رہنما منصوبہ ہے اور کسی سرکاری ادارے یا سرکاری تنظیم سے منسلک نہیں۔",
+      "desc": "یہ ویب سائٹ ایک آزاد سیاحتی معلوماتی رہنما منصوبہ ہے اور کسی سرکاری ادارے یا سرکاری تنظیم سے منسلک نہیں۔",
       "legalLabel": "قانونی صفحات",
       "fine1": "ہر تفصیلی رہنما کے ساتھ ماخذ اور دیکھنے کی تاریخ درج ہے۔ شائع فیس، اوقات اور رسائی بدل سکتی ہے؛ متعلقہ منتظم سے تصدیق کریں۔",
       "fine2": "تصاویر کے اصل مصنف اور ان کے الگ Creative Commons اجازت نامے برقرار ہیں؛ تصویری کریڈٹ کا رابطہ دیکھیں۔",
@@ -1122,7 +1122,7 @@ export const ui: Record<Locale, Content> = {
     "responsibility": {
       "eyebrow": "Awareness and responsibility",
       "h2": "Responsible and protective tourism",
-      "p": "This guide is an independent, non-profit information project. Your role in preserving the fort is part of its care — the points below will help during your visit.",
+      "p": "This guide is an independent information project. Your role in preserving the fort is part of its care — the points below will help during your visit.",
       "cards": [
         {
           "title": "Protect the heritage",
@@ -1234,7 +1234,7 @@ export const ui: Record<Locale, Content> = {
       "fine": "Sources checked 25 October 2026. Maps rating and review count are a dated third-party listing, not reviews collected by this website. See each detailed guide for its primary sources."
     },
     "footer": {
-      "desc": "This website is an independent, non-profit tourism information guide project and is not affiliated with any government agency or commercial operator.",
+      "desc": "This website is an independent tourism information guide project and is not affiliated with any government agency or commercial operator.",
       "legalLabel": "Legal pages",
       "fine1": "Each detailed guide lists its sources and check date. Published prices, opening arrangements and access may change; confirm with the relevant operator.",
       "fine2": "Photographs retain their individual Creative Commons attribution and licences; see Photograph credits and licences.",
